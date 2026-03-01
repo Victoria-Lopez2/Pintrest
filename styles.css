@@ -1,0 +1,83 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f0f0;
+}
+
+header {
+    background-color: aquamarine;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin: 0;
+    font-size: 36px;
+}
+
+.pin-container {
+    position: relative;
+    height: 800px;
+    width: 100%;
+}
+
+.pin {
+   width: 275px;
+   height: 300px;
+   border: 3px solid green;
+   border-radius: 15px;
+   background-color: aqua;
+   background-repeat: no-repeat;
+   background-position: 50% 50%;
+   background-size: cover;
+   position: absolute;
+}
+
+.pin img {
+    height: 150px;
+    width: 100%;
+}
+
+.pin-stationary {
+    border: 3px solid #6F4E37;
+    top: 20px;
+    left: 20px;
+}
+
+.pin-tea {
+    border: 3px solid #2E8B57;
+    top: 20px;
+    left: 320px;
+}
+
+.pin-books {
+    border: 3px solid #1E90FF;
+    top: 20px;
+    left: 620px;
+}
+
+.pin-music {
+    border: 3px solid #9932CC;
+    top: 20px;
+    left: 920px;
+}
+
+.pin-gaming {
+    border: 3px solid #FF6347;
+    top: 350px;
+    left: 20px;
+}
+
+.pin-description {
+    padding: 15px;
+    margin: 0 0 10px 0;
+    font-size: 18px;
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.pin h3{ 
+    background-color: antiquewhite;
+    border-radius: 20px;
+}
+
